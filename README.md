@@ -1,2 +1,3 @@
 # Productivity-Tracker-and-Stopwatch
-A Python productivity tracker with coding and gaming time tracking, AFK detection, daily history, and a Tkinter GUI and a functional Stopwatch.
+A Python productivity tracker with time tracking, AFK detection, daily history, GUI and a functional Stopwatch.
+The UI for now is not so good but else everything is functional
